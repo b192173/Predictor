@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Disease Predictor - Cough & Voice Analysis</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Disease Predictor</h1>
+            <p class="subtitle">Cough & Voice Analysis for Respiratory Health Detection</p>
+        </header>
+
+        <main>
+            <section class="analysis-section">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="cough">Cough Analysis</button>
+                    <button class="tab-btn" data-tab="voice">Voice Analysis</button>
+                </div>
+
+                <div id="cough-tab" class="tab-content active">
+                    <h2>Cough Recording</h2>
+                    <p class="description">Record your cough to analyze for respiratory abnormalities</p>
+                    
+                    <div class="recorder-container">
+                        <div class="audio-visualizer">
+                            <canvas id="cough-visualizer"></canvas>
+                        </div>
+                        <div class="recorder-controls">
+                            <button id="cough-record-btn" class="record-btn">
+                                <span class="btn-icon">●</span> Start Recording
+                            </button>
+                            <button id="cough-stop-btn" class="stop-btn" disabled>
+                                <span class="btn-icon">■</span> Stop
+                            </button>
+                            <button id="cough-play-btn" class="play-btn" disabled>
+                                <span class="btn-icon">▶</span> Play
+                            </button>
+                        </div>
+                        <div class="timer" id="cough-timer">00:00</div>
+                    </div>
+
+                    <button id="cough-analyze-btn" class="analyze-btn" disabled>Analyze Cough</button>
+                </div>
+
+                <div id="voice-tab" class="tab-content">
+                    <h2>Voice Recording</h2>
+                    <p class="description">Record your voice saying "ahhh" for vocal health analysis</p>
+                    
+                    <div class="recorder-container">
+                        <div class="audio-visualizer">
+                            <canvas id="voice-visualizer"></canvas>
+                        </div>
+                        <div class="recorder-controls">
+                            <button id="voice-record-btn" class="record-btn">
+                                <span class="btn-icon">●</span> Start Recording
+                            </button>
+                            <button id="voice-stop-btn" class="stop-btn" disabled>
+                                <span class="btn-icon">■</span> Stop
+                            </button>
+                            <button id="voice-play-btn" class="play-btn" disabled>
+                                <span class="btn-icon">▶</span> Play
+                            </button>
+                        </div>
+                        <div class="timer" id="voice-timer">00:00</div>
+                    </div>
+
+                    <button id="voice-analyze-btn" class="analyze-btn" disabled>Analyze Voice</button>
+                </div>
+            </section>
+
+            <section id="results-section" class="results-section hidden">
+                <h2>Analysis Results</h2>
+                <button id="reset-btn" class="reset-btn">Try Again</button>
+                <div class="result-card" id="result-card">
+                    <div class="disease-possibility">
+                        <h3 id="disease-name">Analyzing...</h3>
+                        <div class="confidence-meter">
+                            <div class="confidence-fill" id="confidence-fill"></div>
+                        </div>
+                        <p>Confidence: <span id="confidence-value">0%</span></p>
+                    </div>
+                    <div class="recommendations">
+                        <h4>Recommendations:</h4>
+                        <ul id="recommendations-list"></ul>
+                    </div>
+                    <div class="features-extracted">
+                        <h4>Audio Features Detected:</h4>
+                        <div id="features-list"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <h2>Hospitals/Guidance</h2>
+                <div class="location-selector">
+                    <select id="location-select">
+                        <option value="">Select your location</option>
+                        <option value="india">India</option>
+                        <option value="usa">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="canada">Canada</option>
+                    </select>
+                    <button id="find-hospitals-btn">Find Nearby Hospitals</button>
+                </div>
+                <div id="hospitals-list" class="hospitals-list hidden"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 AI Disease Predictor. For educational use only.</p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
