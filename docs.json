@@ -1,0 +1,58 @@
+
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "AI Disease Predictor",
+  "theme": "mint",
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": [
+        "index",
+        "getting-started",
+        "how-it-works"
+      ]
+    },
+    {
+      "group": "Features",
+      "pages": [
+        "features/cough-analysis",
+        "features/voice-analysis",
+        "features/audio-visualization",
+        "features/hospital-finder"
+      ]
+    },
+    {
+      "group": "Analysis",
+      "pages": [
+        "analysis/audio-features",
+        "analysis/cough-predictions",
+        "analysis/voice-predictions"
+      ]
+    },
+    {
+      "group": "Usage Guide",
+      "pages": [
+        "usage/recording-a-sample",
+        "usage/analyzing-a-sample",
+        "usage/try-again"
+      ]
+    },
+    {
+      "group": "Technical Documentation",
+      "pages": [
+        "technical/architecture",
+        "technical/tech-stack",
+        "technical/backend",
+        "technical/frontend"
+      ]
+    },
+    {
+      "group": "Important Information",
+      "pages": [
+        "disclaimer",
+        "limitations"
+      ]
+    }
+  ]
+}
+
