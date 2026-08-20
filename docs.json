@@ -38,7 +38,7 @@
       "google-site-verification": "REPLACE_WITH_GOOGLE_TOKEN",
       "robots": "index, follow"
     },
-    "indexing": "navigable"
+    "indexing": "all"
   }
 }
 
