@@ -1,0 +1,187 @@
+---
+title: "Sample Showcase: Tables, Images, and Components"
+sidebarTitle: "Sample Showcase"
+description: "A demo page showcasing tables, images, code blocks, callouts, and interactive components in Mintlify."
+---
+
+This page demonstrates a mix of Mintlify components, tables, images, and code blocks you can use as a reference when authoring documentation.
+
+## Hero Image
+
+<Frame caption="A scenic mountain landscape">
+  ![Mountain landscape at sunset](https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200)
+</Frame>
+
+## Feature Comparison Table
+
+| Plan | Price | Requests / month | Support | Custom Domain |
+| --- | --- | --- | --- | --- |
+| Free | \$0 | 1,000 | Community | No |
+| Starter | \$19/mo | 50,000 | Email | Yes |
+| Pro | \$99/mo | 500,000 | Priority Email | Yes |
+| Enterprise | Custom | Unlimited | Dedicated | Yes |
+
+## Quick Start Steps
+
+<Steps>
+  <Step title="Install the SDK">
+    Install the package using your preferred package manager.
+
+    <CodeGroup>
+
+    ```bash npm
+    npm install predictor-sdk
+    ```
+
+    ```bash yarn
+    yarn add predictor-sdk
+    ```
+
+    ```bash pnpm
+    pnpm add predictor-sdk
+    ```
+
+    </CodeGroup>
+  </Step>
+  <Step title="Configure your API key">
+    Set your API key as an environment variable.
+
+    ```bash
+    export PREDICTOR_API_KEY="sk_live_..."
+    ```
+  </Step>
+  <Step title="Make your first prediction">
+    ```javascript
+    import { Predictor } from "predictor-sdk";
+    
+    const client = new Predictor(process.env.PREDICTOR_API_KEY);
+    const result = await client.predict({ input: "hello world" });
+    console.log(result);
+    ```
+  </Step>
+</Steps>
+
+## Callouts
+
+<Note>
+  This is a note callout for helpful information.
+</Note>
+
+<Tip>
+  Use environment variables to keep secrets out of your codebase.
+</Tip>
+
+<Warning>
+  Never commit your API keys to version control.
+</Warning>
+
+<Info>
+  The SDK supports both synchronous and asynchronous calls.
+</Info>
+
+## Feature Cards
+
+<CardGroup cols={2}>
+  <Card title="Fast Predictions" icon="bolt" href="/">
+    Sub-100ms response times on average across all regions.
+  </Card>
+
+  <Card title="Global Scale" icon="globe" href="/">
+    Deployed across 12 regions worldwide with automatic failover.
+  </Card>
+
+  <Card title="Secure by Default" icon="shield" href="/">
+    End-to-end encryption and SOC 2 Type II compliant infrastructure.
+  </Card>
+
+  <Card title="Developer Friendly" icon="code" href="/">
+    SDKs for Python, JavaScript, Go, Ruby, and Java.
+  </Card>
+</CardGroup>
+
+## Image Gallery
+
+<Frame caption="Team collaboration">
+  ![Team working together](https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200)
+</Frame>
+
+<Frame caption="Modern workspace">
+  ![Modern office workspace](https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200)
+</Frame>
+
+## API Response Example
+
+```json Response
+{
+  "id": "pred_abc123",
+  "status": "success",
+  "confidence": 0.94,
+  "predictions": [
+    { "label": "positive", "score": 0.87 },
+    { "label": "neutral", "score": 0.10 },
+    { "label": "negative", "score": 0.03 }
+  ],
+  "created_at": "2026-08-20T10:30:00Z"
+}
+```
+
+## Endpoint Reference
+
+| Method | Endpoint | Description |
+| --- | --- | --- |
+| `GET` | `/v1/predictions` | List all predictions |
+| `POST` | `/v1/predictions` | Create a new prediction |
+| `GET` | `/v1/predictions/:id` | Retrieve a specific prediction |
+| `DELETE` | `/v1/predictions/:id` | Delete a prediction |
+| `PATCH` | `/v1/predictions/:id` | Update prediction metadata |
+
+## FAQ
+
+<AccordionGroup>
+  <Accordion title="How do I reset my API key?">
+    Navigate to your dashboard, go to Settings, then API Keys, and click Regenerate.
+  </Accordion>
+
+  <Accordion title="What is the rate limit?">
+    Free tier allows 100 requests per minute. Paid tiers scale up to 10,000 requests per minute.
+  </Accordion>
+
+  <Accordion title="Do you support webhooks?">
+    Yes, webhooks are supported on Starter plans and above. Configure them in your dashboard.
+  </Accordion>
+</AccordionGroup>
+
+## Tabs
+
+<Tabs>
+  <Tab title="Python">
+    ```python
+    from predictor import Client
+    
+    client = Client(api_key="sk_live_...")
+    result = client.predict(input="hello")
+    print(result)
+    ```
+  </Tab>
+  <Tab title="JavaScript">
+    ```javascript
+    import { Client } from "predictor-sdk";
+    
+    const client = new Client({ apiKey: "sk_live_..." });
+    const result = await client.predict({ input: "hello" });
+    console.log(result);
+    ```
+  </Tab>
+  <Tab title="cURL">
+    ```bash
+    curl -X POST https://api.predictor.dev/v1/predictions \
+      -H "Authorization: Bearer sk_live_..." \
+      -H "Content-Type: application/json" \
+      -d '{"input": "hello"}'
+    ```
+  </Tab>
+</Tabs>
+
+## Summary
+
+This page combined tables, images, callouts, steps, cards, code groups, tabs, and accordions to demonstrate the range of Mintlify components available for building rich documentation.
