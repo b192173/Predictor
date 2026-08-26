@@ -18,14 +18,27 @@
         }
       ]
     },
-    "groups": [
+    "pages": [
       {
-        "group": "Getting Started",
+        "group": "Getting Startede.",
         "pages": [
-          "index"
+          "sample-showcase"
         ]
-      }
+      },
+      "index"
     ]
+  },
+  "seo": {
+    "metatags": {
+      "canonical": "https://ametech.mintlify.app",
+      "og:site_name": "Ametech",
+      "og:type": "website",
+      "og:image": "https://ametech.mintlify.app/og-image.png",
+      "twitter:card": "summary_large_image",
+      "google-site-verification": "REPLACE_WITH_GOOGLE_TOKEN",
+      "robots": "index, follow"
+    },
+    "indexing": "navigable"
   }
 }
 
